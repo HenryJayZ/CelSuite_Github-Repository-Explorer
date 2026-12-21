@@ -10,10 +10,10 @@ The single-file HTML explorer grows up into two truly native editions: a Kotlin 
 ### Assets
 | Platform | Asset | Type |
 | :-- | :-- | :-- |
-| 📱 Android | `CelSuite-RepoExplorer-v2612.21.1-debug.apk` | Native Kotlin APK |
+| 📱 Android | `CelSuite-RepoExplorer-v2612.21.1.apk` | Native Kotlin APK — 2.1 MB R8 release build |
 | 🐧 Linux | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64` | Nuitka onefile |
 | 🐧 Linux | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64.tar.xz` | Nuitka standalone |
-| 🪟 Windows | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka CI builds |
+| 🪟 Windows | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka onefile / standalone |
 | 📄 Docs | `README.md`, `CHANGELOG.md`, `RELEASE_NOTES.md` | Updated |
 
 

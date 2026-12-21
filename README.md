@@ -28,10 +28,10 @@ Two generations are available on the Releases tab:
 ### Native Edition — `v2612.21.1` (Latest)
 | Platform | Download Asset | Type | Description |
 | :-- | :-- | :-- | :-- |
-| 📱 **Android** | `CelSuite-RepoExplorer-v2612.21.1-debug.apk` | Native Kotlin + Jetpack Compose | Package `HenryJayZ.CelSuite.RepoExplorer`, launcher label **Cel.Repo Exp**; adaptive `#120B24` icon + legacy mipmaps |
+| 📱 **Android** | `CelSuite-RepoExplorer-v2612.21.1.apk` | Native Kotlin + Jetpack Compose | **2.1 MB R8-minified release build**; package `HenryJayZ.CelSuite.RepoExplorer`, launcher label **Cel.Repo Exp**; adaptive `#120B24` icon + legacy mipmaps |
 | 🐧 **Linux** | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64.tar.xz` | Nuitka standalone | Extract and run `Cel.RepoExp.dist/Cel.RepoExp` |
 | 🐧 **Linux** | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64` | Nuitka onefile | `chmod +x` and launch directly |
-| 🪟 **Windows** | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka (CI) | Built by the source repository's Nuitka GitHub Actions workflow |
+| 🪟 **Windows** | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka | Windows onefile and standalone builds |
 
 Native edition highlights:
 - **Android:** Kotlin + Compose, OkHttp GitHub REST/Git Data API, Android Keystore AES-GCM token storage, content-addressed local cache, nine themes + Liquid Glass + wallpaper engine, adaptive icon per the CelSuite specification (512px artwork, `#120B24` background, 92dp foreground in 108dp canvas, 48–192px legacy fallbacks).
