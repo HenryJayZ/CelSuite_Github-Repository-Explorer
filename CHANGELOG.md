@@ -1,5 +1,12 @@
 # Changelog
 
+## v2612.21.1 — Native Kotlin + Nuitka Edition
+- **Android rewritten natively** in Kotlin + Jetpack Compose (no WebView): package `HenryJayZ.CelSuite.RepoExplorer`, launcher label `Cel.Repo Exp`, version `v2612.21.1` (versionCode 2612211).
+- **Adaptive launcher icon** following the CelSuite spec: 512×512 `drawable-nodpi/ic_cellium_brand.png` from `icon.webp`, solid `#120B24` background shape, `<layer-list>` foreground placing artwork at 92dp×92dp inside the 108dp canvas, `<adaptive-icon>` XML for both launcher variants, and 48/72/96/144/192px legacy PNG fallbacks in `mipmap-mdpi`…`xxxhdpi`.
+- **Native desktop rewritten** in Python + PySide6 with slim **Nuitka** standalone/onefile packaging (no WebView2/Tauri/Electron).
+- **Full feature parity:** encrypted saved accounts, repo picker with favourites/branches/new repo/open other, tabs, split vertical/horizontal panes, icons/details browsers, breadcrumbs, sidebar quick/recent/bookmarks/info, previews (text, SVG, image, media info), inline editing, atomic Git Data API commits (new folder/upload/rename/delete/copy/cut/paste/move/edit), conflict resolution, whole-repo search, properties, logs, help, nine themes + Liquid Glass + wallpaper engine, content-addressed cache with per-repo pins and offline fallback.
+- **Verified:** Gradle unit/Robolectric tests, Firebase Test Lab instrumentation walkthrough (16 screens) + Robo suite on Android 16 (API 36), PC pytest suite (15 passed), PC offscreen smoke test, Nuitka Linux standalone/onefile smoke tests.
+
 ## v269.26.3
 - Native shells added to the asset matrix: Windows single-file portable exe (WebView2), Linux AppImage + deb (Tauri v2), Android signed APK — all produced by Actions on every tag
 - Shipping builds are now obfuscated (control-flow flattening + base64 string array); the readable master stays local-only and is never committed

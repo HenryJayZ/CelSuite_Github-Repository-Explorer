@@ -2,40 +2,56 @@
   <img src="icon.webp" width="120" style="border-radius: 28px" alt="CelSuite Repo Explorer"/>
 </p>
 <h1 align="center">CelSuite — GitHub Repository Explorer</h1>
-<p align="center"><b>Windows-Explorer-grade file management for GitHub repos, packed into one obfuscated HTML file and four native shells. Upload, move, rename, delete, preview, edit — every action lands as a single clean atomic commit.</b></p>
+<p align="center"><b>Windows-Explorer-grade file management for GitHub repos — now rebuilt as a native Kotlin + Jetpack Compose Android app and a native PySide6/Nuitka desktop edition. Upload, move, rename, delete, preview, edit — every action lands as a single clean atomic commit.</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/RELEASE-v269.28.0-ff4d4d?style=for-the-badge" alt="release"/>
+  <img src="https://img.shields.io/badge/RELEASE-v2612.21.1-ff4d4d?style=for-the-badge" alt="release"/>
   <img src="https://img.shields.io/badge/PLATFORM-WINDOWS%20%7C%20LINUX%20%7C%20ANDROID-0067c0?style=for-the-badge" alt="platform"/>
-  <img src="https://img.shields.io/badge/SHELL-WEBVIEW2%20%7C%20TAURI%20%7C%20WEBVIEW-6ccb5f?style=for-the-badge" alt="shell"/>
+  <img src="https://img.shields.io/badge/STACK-KOTLIN%20COMPOSE%20%7C%20PYSIDE6%20%2B%20NUITKA-6ccb5f?style=for-the-badge" alt="stack"/>
   <img src="https://img.shields.io/badge/LICENSE-PROPRIETARY-8a8a8a?style=for-the-badge" alt="license"/>
 </p>
 <img src="banner.webp" width="100%" style="border-radius: 14px" alt="banner"/>
 
 ## Overview
 
-**CelSuite GitHub Repository Explorer** is a complete browser-native repo workspace:
+**CelSuite GitHub Repository Explorer** is now a native repo workspace — Kotlin + Jetpack Compose on Android, Python + PySide6/Nuitka on desktop (the original HTML app remains in the legacy release):
 
 - **Explorer Shell:** Tabs, Nemo-style split panes (F3/F4), breadcrumbs, sidebar rails, marquee + touch selection, context menus, icons/details views.
 - **Real Git Writes:** Uploads, moves, renames, deletes & text edits compile into atomic blob → tree → commit → ref transactions; name conflicts ask instead of guessing.
-- **Local Cache Cloud:** Trees, text blobs & thumbnails live in an IndexedDB content-addressed cloud; repos open instantly and only refresh on Retry.
-- **Preview Pipeline:** Images with live animated SVG/GIF/WebP, audio, video, font type-specimens, inline text editor.
+- **Local Cache:** Trees, text blobs & thumbnails live in a content-addressed local cache; cached repos open instantly and only refresh on Retry/Refresh.
+- **Preview Pipeline:** Images, sanitized SVG rendering, audio/video/font info cards and an inline text editor.
 - **Safety Rails:** Encrypted token at rest, password-manager login, READ ONLY mode, full system logs.
 
 ## Downloads & Releases
 
-All executables, mobile packages and single-file builds are produced by the private factory's GitHub Actions on every tag and published here.
+Two generations are available on the Releases tab:
 
-👉 **Download the Latest Release (v269.28.0)**
-
+### Native Edition — `v2612.21.1` (Latest)
 | Platform | Download Asset | Type | Description |
 | :-- | :-- | :-- | :-- |
-| 📱 **Android** | `CelSuite-RepoExplorer-v269.28.0.apk` | Mobile App | WebView shell, works offline, tiny |
-| 🪟 **Windows** | `CelSuite-RepoExplorer-Windows-Portable.exe` | Single File | WebView2 portable executable (zero install, double-click to run) |
-| 🪟 **Windows** | `CelSuite-RepoExplorer-Windows-Standalone.zip` | Standalone Folder | Unzip and run for instant cold-boot startup |
-| 🐧 **Linux** | `CelSuite-RepoExplorer-Linux-Portable.bin` | AppImage | `chmod +x` and launch directly |
-| 🐧 **Linux** | `CelSuite-RepoExplorer-Linux-Standalone.deb` | Debian Package | `sudo dpkg -i` and go |
-| 📄 **Any OS** | `CelSuite-RepoExplorer-v269.28.0.html` | Single File | The entire app, obfuscated, double-click anywhere |
-| 🗜️ **Any OS** | `CelSuite-RepoExplorer-v269.28.0-Portable.zip` | Web Pack | html + icon + wallpaper for your own server |
+| 📱 **Android** | `CelSuite-RepoExplorer-v2612.21.1-debug.apk` | Native Kotlin + Jetpack Compose | Package `HenryJayZ.CelSuite.RepoExplorer`, launcher label **Cel.Repo Exp**; adaptive `#120B24` icon + legacy mipmaps |
+| 🐧 **Linux** | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64.tar.xz` | Nuitka standalone | Extract and run `Cel.RepoExp.dist/Cel.RepoExp` |
+| 🐧 **Linux** | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64` | Nuitka onefile | `chmod +x` and launch directly |
+| 🪟 **Windows** | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka (CI) | Built by the source repository's Nuitka GitHub Actions workflow |
+
+Native edition highlights:
+- **Android:** Kotlin + Compose, OkHttp GitHub REST/Git Data API, Android Keystore AES-GCM token storage, content-addressed local cache, nine themes + Liquid Glass + wallpaper engine, adaptive icon per the CelSuite specification (512px artwork, `#120B24` background, 92dp foreground in 108dp canvas, 48–192px legacy fallbacks).
+- **Desktop:** Python + PySide6 native widgets (no WebView), slim Nuitka standalone/onefile builds, same atomic commit + preview/edit + cache + themes feature set.
+- **Verified:** Android Gradle unit/Robolectric tests, Firebase Test Lab instrumentation walkthrough (16 screens) + Robo suite on Android 16 (API 36), PC pytest suite (15 passed), PC offscreen smoke test, and Nuitka Linux standalone/onefile smoke tests.
+
+### Legacy HTML / WebView Edition — `v269.28.0`
+| Platform | Download Asset | Type | Description |
+| :-- | :-- | :-- | :-- |
+| 📱 **Android** | `CelSuite-RepoExplorer-v269.28.0.apk` | WebView shell | Previous HTML-wrapper APK |
+| 🪟 **Windows** | `CelSuite-RepoExplorer-Windows-Portable.exe` | Single File | WebView2 portable executable |
+| 🪟 **Windows** | `CelSuite-RepoExplorer-Windows-Standalone.zip` | Standalone Folder | WebView2 standalone folder |
+| 🐧 **Linux** | `CelSuite-RepoExplorer-Linux-Portable.bin` | AppImage | Previous Tauri/AppImage build |
+| 🐧 **Linux** | `CelSuite-RepoExplorer-Linux-Standalone.deb` | Debian Package | Previous Tauri/deb build |
+| 📄 **Any OS** | `CelSuite-RepoExplorer-v269.28.0.html` | Single File | Original obfuscated HTML app |
+| 🗜️ **Any OS** | `CelSuite-RepoExplorer-v269.28.0-Portable.zip` | Web Pack | Original html + assets pack |
+
+👉 **[Download the Latest Native Release (v2612.21.1)](https://github.com/HenryJayZ/CelSuite_Github-Repository-Explorer/releases/tag/v2612.21.1)**
+
+---
 
 ## Key Features
 
@@ -51,32 +67,32 @@ All executables, mobile packages and single-file builds are produced by the priv
 
 ## How It Works
 
-    Browser / native shell                          GitHub Git Data API
-           │                                                 │
-           ├──── GET tree (recursive, cached) ──────────────>│  (Instant open)
-           ├──── POST blobs (worker-encoded) ───────────────>│  (Uploads)
-           ├──── POST tree (base_tree + deltas) ────────────>│  (Move/rename/delete)
-           ├──── POST commit + PATCH ref ───────────────────>│  (Atomic save)
-           └──── IndexedDB cloud ← trees / blobs / thumbs    │  (Offline instant)
+    Android (Kotlin + Compose) / PC (PySide6 + Nuitka)      GitHub Git Data API
+               │                                                     │
+               ├──── GET tree (recursive, cached) ─────────────────>│  Instant open / offline
+               ├──── POST blobs (base64 upload) ────────────────────>│  Uploads
+               ├──── POST tree (base_tree + deltas) ───────────────>│  Move / rename / delete
+               ├──── POST commit + PATCH ref ──────────────────────>│  Atomic save
+               └──── local cache ← trees / blobs / thumbs ──────────┘
 
 ## Quick Setup
 
-### Android Setup:
-1. Install the APK (allow unknown sources once).
-2. Open, sign in with username + PAT, pick a repo. Done.
+### Android
+1. Install `CelSuite-RepoExplorer-v2612.21.1-debug.apk` (allow unknown sources once).
+2. Open **Cel.Repo Exp**, sign in with username + PAT, pick a repo. Done.
 
-### PC Setup (Windows / Linux):
-1. Download the Portable exe / Linux bin (or install the deb).
-2. Launch — WebView2 ships with Windows 10/11; WebKit ships with most distros.
+### PC (Windows / Linux)
+1. Download the Nuitka onefile binary or the standalone archive from Releases.
+2. Run `Cel.RepoExp` / `Cel.RepoExp.exe` (no WebView, no browser runtime required).
 3. Sign in with a classic `repo` token or fine-grained **Contents: Read & write**.
 
-### Any-OS Setup:
-1. Double-click the single html file (or unzip the Web Pack on your server).
-2. Sign in, pick a repo, drag things. Every fix is one commit.
+### Developer build
+- Android: `gradle :app:assembleDebug :app:testDebugUnitTest`
+- PC: `cd "PC Version" && python3 -m pytest tests -q && python3 build_nuitka.py --target standalone --upx --jobs 4`
 
 ## Changelog
 
-See CHANGELOG.md for full version history and release notes.
+See [CHANGELOG.md](CHANGELOG.md) for full version history and release notes, including the native `v2612.21.1` conversion.
 
 ## License
 

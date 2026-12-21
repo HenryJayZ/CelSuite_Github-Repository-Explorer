@@ -1,4 +1,21 @@
-## v269.26.3 — "Feathers for Everything"
+## v2612.21.1 — "Native at Last"
+
+The single-file HTML explorer grows up into two truly native editions: a Kotlin + Jetpack Compose Android app and a PySide6 desktop workspace frozen with Nuitka.
+
+- **Android:** package `HenryJayZ.CelSuite.RepoExplorer`, launcher label `Cel.Repo Exp`, `v2612.21.1` (2612211), adaptive `#120B24` icon with 92dp foreground in 108dp canvas + legacy mipmaps, Material3/Compose Liquid Glass chrome, nine themes, wallpaper engine, local cache, Keystore-backed token storage.
+- **PC:** Python 3 + PySide6 native widgets (no embedded browser), Nuitka slim standalone and onefile builds; Windows/Linux CI workflow included in source.
+- **Core:** every HTML feature ported — atomic Git Data API commits, conflict Replace/Keep both/Skip, previews (text/SVG/image/media), editor, search, properties, logs, help, sidebar rails, split panes, shortcuts.
+- **Verification:** Android 6 unit tests + FTL instrumentation (16 screens) + FTL Robo on Android 16; PC 15 pytest tests + smoke test in source and frozen builds.
+
+### Assets
+| Platform | Asset | Type |
+| :-- | :-- | :-- |
+| 📱 Android | `CelSuite-RepoExplorer-v2612.21.1-debug.apk` | Native Kotlin APK |
+| 🐧 Linux | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64` | Nuitka onefile |
+| 🐧 Linux | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64.tar.xz` | Nuitka standalone |
+| 🪟 Windows | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka CI builds |
+| 📄 Docs | `README.md`, `CHANGELOG.md`, `RELEASE_NOTES.md` | Updated |
+
 
 One pass, four wounds closed: native shells for the whole matrix, obfuscated shipping, a sibling-exact README, and the wallpaper fix retained.
 
