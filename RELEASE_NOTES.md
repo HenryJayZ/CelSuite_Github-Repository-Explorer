@@ -1,38 +1,59 @@
-## v2612.21.1 — "Native at Last"
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Github-Repository-Explorer/main/icon.webp" width="130" alt="CelSuite Repo Explorer" />
+</p>
+<h1 align="center">CelSuite Repo Explorer · v2612.21.1</h1>
+<p align="center"><b>Native Kotlin + Compose on Android · Native PySide6 + Nuitka on desktop</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/RELEASE-v2612.21.1-ff4d4d?style=for-the-badge" alt="release"/>
+  <img src="https://img.shields.io/badge/PLATFORM-ANDROID%20%7C%20WINDOWS%20%7C%20LINUX-0067c0?style=for-the-badge" alt="platform"/>
+  <img src="https://img.shields.io/badge/STACK-KOTLIN%20COMPOSE%20%7C%20PYSIDE6%20%2B%20NUITKA-6ccb5f?style=for-the-badge" alt="stack"/>
+</p>
+<img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Github-Repository-Explorer/main/banner.webp" width="100%" alt="CelSuite Repo Explorer banner" />
 
-The single-file HTML explorer grows up into two truly native editions: a Kotlin + Jetpack Compose Android app and a PySide6 desktop workspace frozen with Nuitka.
+---
 
-- **Android:** package `HenryJayZ.CelSuite.RepoExplorer`, launcher label `Cel.Repo Exp`, `v2612.21.1` (2612211), adaptive `#120B24` icon with 92dp foreground in 108dp canvas + legacy mipmaps, Material3/Compose Liquid Glass chrome, nine themes, wallpaper engine, local cache, Keystore-backed token storage.
-- **PC:** Python 3 + PySide6 native widgets (no embedded browser), Nuitka slim standalone and onefile builds; Windows/Linux CI workflow included in source.
-- **Core:** every HTML feature ported — atomic Git Data API commits, conflict Replace/Keep both/Skip, previews (text/SVG/image/media), editor, search, properties, logs, help, sidebar rails, split panes, shortcuts.
-- **Verification:** Android 6 unit tests + FTL instrumentation (16 screens) + FTL Robo on Android 16; PC 15 pytest tests + smoke test in source and frozen builds.
+## CelSuite Repo Explorer v2612.21.1 — Native at Last
 
-### Assets
+The single-file HTML explorer grows up into two truly native editions: a **Kotlin + Jetpack Compose Android app** and a **PySide6 desktop workspace frozen with Nuitka**.
+
+### 📱 Android APK (small release build)
+- `CelSuite-RepoExplorer-v2612.21.1.apk` is the **R8-minified, resource-shrunk release build (2.1 MB)** instead of the 18 MB debug APK.
+- Package `HenryJayZ.CelSuite.RepoExplorer`, launcher label **Cel.Repo Exp**, version `v2612.21.1` (versionCode 2612211), minSdk 24 / targetSdk 36.
+- Signed with the CelSuite debug certificate so it sideloads cleanly; it is not a Play Store upload key.
+- Adaptive launcher icon per the CelSuite spec: 512×512 artwork, solid `#120B24` background, 92dp foreground inside the 108dp canvas, plus 48/72/96/144/192px legacy mipmaps.
+- OkHttp GitHub REST + Git Data API client, Android Keystore AES-GCM token storage, content-addressed local cache, nine themes + Liquid Glass + wallpaper engine.
+
+### 🖥️ Native PC (Nuitka)
 | Platform | Asset | Type |
 | :-- | :-- | :-- |
-| 📱 Android | `CelSuite-RepoExplorer-v2612.21.1.apk` | Native Kotlin APK — 2.1 MB R8 release build |
-| 🐧 Linux | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64` | Nuitka onefile |
+| 🐧 Linux | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64` | Nuitka onefile (`chmod +x` and run) |
 | 🐧 Linux | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64.tar.xz` | Nuitka standalone |
-| 🪟 Windows | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka onefile / standalone |
-| 📄 Docs | `README.md`, `CHANGELOG.md`, `RELEASE_NOTES.md` | Updated |
+| 🪟 Windows | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` | Nuitka onefile |
+| 🪟 Windows | `Cel.RepoExp-PC-v2612.21.1-windows-x64.zip` | Nuitka standalone |
 
+No WebView2/Tauri/Electron anywhere: real Qt widgets via PySide6.
 
-One pass, four wounds closed: native shells for the whole matrix, obfuscated shipping, a sibling-exact README, and the wallpaper fix retained.
+### Included features
+Encrypted saved accounts, repo picker with favourites/branches/new repo/open other, tabs, split vertical/horizontal panes, icons/details browsers, breadcrumbs, sidebar quick/recent/bookmarks/info, previews (text, sanitized SVG, image, media info), inline editing, atomic commits (new folder/upload/rename/delete/copy/cut/paste/move/edit), Replace/Keep both/Skip conflict resolution, whole-repo search, properties, logs, help, nine themes, wallpaper engine and per-repo cache pins with offline fallback.
 
-- **Native shells:** Windows portable exe + standalone zip (WebView2), Linux AppImage + deb (Tauri v2), Android signed APK (WebView) — built by Actions on every tag
-- **Obfuscated shipping:** the repo and every release asset now carry obfuscated bytes; the readable master stays local-only
-- **README:** rebuilt to the exact CelSuite sibling template (icon/badge header removed — siblings don't ship one)
-- **Wallpaper:** `file://` probe retained so the single-file build renders its wallpaper straight from disk
-- **Version:** strings bumped to 269.26.3, SALT untouched (saved logins stay valid)
+### Verification
+- Android release APK: Firebase Test Lab Robo on Android 16 / API 36 — **passed**. (The FTL instrumentation harness cannot run against an R8-minified APK; the debug build's 16-screen walkthrough passed earlier.)
+- Android unit + Robolectric tests: passed.
+- PC: `pytest` 15 passed; `--smoke-test` passed in source, Nuitka Linux standalone/onefile and Nuitka Windows standalone/onefile builds.
 
-### Assets
+### SHA-256
+```
+b32da9a3eb87385ea690f892f38b06891842eacd6549f03d8d2ca10a7eec3873  CelSuite-RepoExplorer-v2612.21.1.apk
+3c2d837e49df5d8fc016d76e6c67f2eada6782676e858fee99fe438cdc82d66c  Cel.RepoExp-PC-v2612.21.1-windows-x64.exe
+42b674cc27ef79f75f1f6926caefe81d7f8f71ef6b2bcdffdd89ecd37a1141a4  Cel.RepoExp-PC-v2612.21.1-windows-x64.zip
+40475b36ee151c3534f5bfc3e48f34daab1de1fdc7220221369211804f07c50a  Cel.RepoExp-PC-v2612.21.1-linux-x86_64
+8c3507d5191ef08205fd6150896ae8d8a0ea512b35e37776e691d77d60d38f29  Cel.RepoExp-PC-v2612.21.1-linux-x86_64.tar.xz
+```
 
-| Platform | Download Asset | Type | Description |
-| :-- | :-- | :-- | :-- |
-| 📱 **Android** | `CelSuite-RepoExplorer-v269.26.3.apk` | Mobile App | WebView shell, works offline, tiny |
-| 🪟 **Windows** | `CelSuite-RepoExplorer-Windows-Portable.exe` | Single File | WebView2 portable executable (zero install, double-click to run) |
-| 🪟 **Windows** | `CelSuite-RepoExplorer-Windows-Standalone.zip` | Standalone Folder | Unzip and run for instant cold-boot startup |
-| 🐧 **Linux** | `CelSuite-RepoExplorer-Linux-Portable.bin` | AppImage | `chmod +x` and launch directly |
-| 🐧 **Linux** | `CelSuite-RepoExplorer-Linux-Standalone.deb` | Debian Package | `sudo dpkg -i` and go |
-| 📄 **Any OS** | `CelSuite-RepoExplorer-v269.26.3.html` | Single File | The entire app, obfuscated, double-click anywhere |
-| 🗜️ **Any OS** | `CelSuite-RepoExplorer-v269.26.3-Portable.zip` | Web Pack | html + icon + wallpaper for your own server |
+See [CHANGELOG.md](https://github.com/HenryJayZ/CelSuite_Github-Repository-Explorer/blob/main/CHANGELOG.md) and [RELEASE_NOTES.md](https://github.com/HenryJayZ/CelSuite_Github-Repository-Explorer/blob/main/RELEASE_NOTES.md).
+
+---
+
+<img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Github-Repository-Explorer/main/banner_footer.webp" width="100%" alt="CelSuite Repo Explorer footer" />
+
+<p align="center"><sub>Part of the <b>CelSuite</b> family — programs you didn't know you needed. Built with love by HenryJayz.</sub></p>
