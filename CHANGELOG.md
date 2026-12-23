@@ -1,5 +1,13 @@
 # Changelog
 
+## v2612.23.0 — Releases, links & polish
+- **File context menu:** Open in Browser and Copy GitHub Link for the selected file/folder on its current branch.
+- **Releases browser:** explore any repository's GitHub releases with notes, tags, asset list/sizes and download links, plus an open-release-page shortcut.
+- **Return to repository picker** from the Android account menu and the PC account menu.
+- **Marquee repo names** on the Android repository picker (and desktop picker rows) when the text overflows.
+- Version bumped to v2612.23.0 (Android versionCode 2612230, PC internal 2612.23.0); release APK is R8-minified (2.1 MB) and Robo-verified.
+- **Verified:** Android Gradle unit/Robolectric tests, FTL instrumentation walkthrough (18 screens) + Robo on Android 16 (API 36), PC pytest (16 passed), PC smoke test (11 dialogs), Nuitka Linux/Windows smoke tests.
+
 ## v2612.21.1 — Native Kotlin + Nuitka Edition
 - **Android rewritten natively** in Kotlin + Jetpack Compose (no WebView): package `HenryJayZ.CelSuite.RepoExplorer`, launcher label `Cel.Repo Exp`, version `v2612.21.1` (versionCode 2612211). Release APK is R8-minified/resource-shrunk to **2.1 MB** and Robo-verified on Android 16.
 - **Adaptive launcher icon** following the CelSuite spec: 512×512 `drawable-nodpi/ic_cellium_brand.png` from `icon.webp`, solid `#120B24` background shape, `<layer-list>` foreground placing artwork at 92dp×92dp inside the 108dp canvas, `<adaptive-icon>` XML for both launcher variants, and 48/72/96/144/192px legacy PNG fallbacks in `mipmap-mdpi`…`xxxhdpi`.
