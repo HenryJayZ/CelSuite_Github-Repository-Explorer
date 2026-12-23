@@ -1,14 +1,22 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Github-Repository-Explorer/main/icon.webp" width="130" alt="CelSuite Repo Explorer" />
 </p>
-<h1 align="center">CelSuite Repo Explorer · v2612.21.1</h1>
+<h1 align="center">CelSuite Repo Explorer · v2612.23.0</h1>
 <p align="center"><b>Native Kotlin + Compose on Android · Native PySide6 + Nuitka on desktop</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/RELEASE-v2612.21.1-ff4d4d?style=for-the-badge" alt="release"/>
+  <img src="https://img.shields.io/badge/RELEASE-v2612.23.0-ff4d4d?style=for-the-badge" alt="release"/>
   <img src="https://img.shields.io/badge/PLATFORM-ANDROID%20%7C%20WINDOWS%20%7C%20LINUX-0067c0?style=for-the-badge" alt="platform"/>
-  <img src="https://img.shields.io/badge/STACK-KOTLIN%20COMPOSE%20%7C%20PYSIDE6%20%2B%20NUITKA-6ccb5f?style=for-the-badge" alt="stack"/>
 </p>
 <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Github-Repository-Explorer/main/banner.webp" width="100%" alt="CelSuite Repo Explorer banner" />
+
+---
+
+## v2612.23.0 — Releases, links & polish
+
+- **Open in Browser / Copy GitHub Link** in the file long-press menu.
+- **Releases browser** with notes, assets and download links for any repo.
+- **Return to repo picker** from the account menu.
+- **Marquee repo names** on the picker when they overflow.
 
 ---
 
@@ -51,6 +59,13 @@ b32da9a3eb87385ea690f892f38b06891842eacd6549f03d8d2ca10a7eec3873  CelSuite-RepoE
 ```
 
 See [CHANGELOG.md](https://github.com/HenryJayZ/CelSuite_Github-Repository-Explorer/blob/main/CHANGELOG.md) and [RELEASE_NOTES.md](https://github.com/HenryJayZ/CelSuite_Github-Repository-Explorer/blob/main/RELEASE_NOTES.md).
+
+---
+
+<img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Github-Repository-Explorer/main/banner_footer.webp" width="100%" alt="CelSuite Repo Explorer footer" />
+
+<p align="center"><sub>Part of the <b>CelSuite</b> family — programs you didn't know you needed. Built with love by HenryJayz.</sub></p>
+
 
 ---
 

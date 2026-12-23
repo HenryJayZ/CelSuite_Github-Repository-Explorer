@@ -25,18 +25,18 @@
 
 Two generations are available on the Releases tab:
 
-### Native Edition — `v2612.21.1` (Latest)
+### Native Edition — `v2612.23.0` (Latest)
 | Platform | Download Asset | Type | Description |
 | :-- | :-- | :-- | :-- |
-| 📱 **Android** | `CelSuite-RepoExplorer-v2612.21.1.apk` | Native Kotlin + Jetpack Compose | **2.1 MB R8-minified release build**; package `HenryJayZ.CelSuite.RepoExplorer`, launcher label **Cel.Repo Exp**; adaptive `#120B24` icon + legacy mipmaps |
-| 🐧 **Linux** | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64.tar.xz` | Nuitka standalone | Extract and run `Cel.RepoExp.dist/Cel.RepoExp` |
-| 🐧 **Linux** | `Cel.RepoExp-PC-v2612.21.1-linux-x86_64` | Nuitka onefile | `chmod +x` and launch directly |
-| 🪟 **Windows** | `Cel.RepoExp-PC-v2612.21.1-windows-x64.exe` / `.zip` | Nuitka | Windows onefile and standalone builds |
+| 📱 **Android** | `CelSuite-RepoExplorer-v2612.23.0.apk` | Native Kotlin + Jetpack Compose | **2.1 MB R8-minified release build**; package `HenryJayZ.CelSuite.RepoExplorer`, launcher label **Cel.Repo Exp**; adaptive `#120B24` icon + legacy mipmaps |
+| 🐧 **Linux** | `Cel.RepoExp-PC-v2612.23.0-linux-x86_64.tar.xz` | Nuitka standalone | Extract and run `Cel.RepoExp.dist/Cel.RepoExp` |
+| 🐧 **Linux** | `Cel.RepoExp-PC-v2612.23.0-linux-x86_64` | Nuitka onefile | `chmod +x` and launch directly |
+| 🪟 **Windows** | `Cel.RepoExp-PC-v2612.23.0-windows-x64.exe` / `.zip` | Nuitka | Windows onefile and standalone builds |
 
 Native edition highlights:
-- **Android:** Kotlin + Compose, OkHttp GitHub REST/Git Data API, Android Keystore AES-GCM token storage, content-addressed local cache, nine themes + Liquid Glass + wallpaper engine, adaptive icon per the CelSuite specification (512px artwork, `#120B24` background, 92dp foreground in 108dp canvas, 48–192px legacy fallbacks).
+- **Android:** Kotlin + Compose, OkHttp GitHub REST/Git Data API, Android Keystore AES-GCM token storage, content-addressed local cache, nine themes + Liquid Glass + wallpaper engine, releases browser, marquee repo picker, file GitHub-link actions, adaptive icon per the CelSuite specification (512px artwork, `#120B24` background, 92dp foreground in 108dp canvas, 48–192px legacy fallbacks).
 - **Desktop:** Python + PySide6 native widgets (no WebView), slim Nuitka standalone/onefile builds, same atomic commit + preview/edit + cache + themes feature set.
-- **Verified:** Android Gradle unit/Robolectric tests, Firebase Test Lab instrumentation walkthrough (16 screens) + Robo suite on Android 16 (API 36), PC pytest suite (15 passed), PC offscreen smoke test, and Nuitka Linux standalone/onefile smoke tests.
+- **Verified:** Android Gradle unit/Robolectric tests, Firebase Test Lab instrumentation walkthrough (18 screens) + Robo suite on Android 16 (API 36), PC pytest suite (16 passed), PC offscreen smoke test, and Nuitka Linux/Windows smoke tests.
 
 ### Legacy HTML / WebView Edition — `v269.28.0`
 | Platform | Download Asset | Type | Description |
@@ -49,7 +49,7 @@ Native edition highlights:
 | 📄 **Any OS** | `CelSuite-RepoExplorer-v269.28.0.html` | Single File | Original obfuscated HTML app |
 | 🗜️ **Any OS** | `CelSuite-RepoExplorer-v269.28.0-Portable.zip` | Web Pack | Original html + assets pack |
 
-👉 **[Download the Latest Native Release (v2612.21.1)](https://github.com/HenryJayZ/CelSuite_Github-Repository-Explorer/releases/tag/v2612.21.1)**
+👉 **[Download the Latest Native Release (v2612.23.0)](https://github.com/HenryJayZ/CelSuite_Github-Repository-Explorer/releases/tag/v2612.23.0)**
 
 ---
 
