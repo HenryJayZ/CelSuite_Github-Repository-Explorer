@@ -4,7 +4,7 @@
 <h1 align="center">CelSuite — GitHub Repository Explorer</h1>
 <p align="center"><b>Windows-Explorer-grade file management for GitHub repos — now rebuilt as a native Kotlin + Jetpack Compose Android app and a native PySide6/Nuitka desktop edition. Upload, move, rename, delete, preview, edit — every action lands as a single clean atomic commit.</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/RELEASE-v2612.21.1-ff4d4d?style=for-the-badge" alt="release"/>
+  <img src="https://img.shields.io/badge/RELEASE-v2612.23.0-ff4d4d?style=for-the-badge" alt="release"/>
   <img src="https://img.shields.io/badge/PLATFORM-WINDOWS%20%7C%20LINUX%20%7C%20ANDROID-0067c0?style=for-the-badge" alt="platform"/>
   <img src="https://img.shields.io/badge/STACK-KOTLIN%20COMPOSE%20%7C%20PYSIDE6%20%2B%20NUITKA-6ccb5f?style=for-the-badge" alt="stack"/>
   <img src="https://img.shields.io/badge/LICENSE-PROPRIETARY-8a8a8a?style=for-the-badge" alt="license"/>
@@ -78,7 +78,7 @@ Native edition highlights:
 ## Quick Setup
 
 ### Android
-1. Install `CelSuite-RepoExplorer-v2612.21.1-debug.apk` (allow unknown sources once).
+1. Install `CelSuite-RepoExplorer-v2612.23.0.apk` (allow unknown sources once).
 2. Open **Cel.Repo Exp**, sign in with username + PAT, pick a repo. Done.
 
 ### PC (Windows / Linux)
@@ -92,7 +92,7 @@ Native edition highlights:
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for full version history and release notes, including the native `v2612.21.1` conversion.
+See [CHANGELOG.md](CHANGELOG.md) for full version history and release notes, including the native `v2612.23.0` release.
 
 ## License
 
